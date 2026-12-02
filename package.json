@@ -5,6 +5,10 @@
   "scripts": {
     "dev": "bun scripts/serve.ts",
     "check": "bun scripts/check.ts",
-    "test": "bun test"
+    "test": "bun test",
+    "edit": "pinedan site"
+  },
+  "devDependencies": {
+    "pinedan": "github:pal3vsky/pinedan#ben/prototypes/content-panel"
   }
 }
