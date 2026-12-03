@@ -9,52 +9,68 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oxygen:wght@400;700&amp;family=Raleway:ital,wght@0,400;0,700;1,400&amp;display=swap">
-<link rel="stylesheet" href="classic.css">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="theme.css">
+<script src="site.js" defer></script>
 </head>
-<body>
-<header>
-  <a class="sitename" href="./">dan freder</a>
+<body data-theme="classic">
+<header data-block="band" data-role="header" data-align="center">
+  <div data-inner>
+    <div data-block="text"><p><a class="sitename" href="./">dan freder</a></p></div>
+    <nav data-block="tabs">
+      <a href="./">installation</a>
+      <a href="photo--video.html" aria-current="page">photo &amp; video</a>
+      <a href="web.html">web</a>
+      <a href="other.html">other</a>
+      <a href="bio--contact.html">bio / contact</a>
+    </nav>
+  </div>
 </header>
-<nav>
-  <ul>
-    <li><a href="./">installation</a></li>
-    <li class="active"><a href="photo--video.html">photo &amp; video</a></li>
-    <li><a href="web.html">web</a></li>
-    <li><a href="other.html">other</a></li>
-    <li><a href="bio--contact.html">bio / contact</a></li>
-  </ul>
-</nav>
 <main>
-<section class="pair">
-<figure class="credit">
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/cCxWBvWclmQ" title="Anderson .Paak Mix" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<section data-block="band">
+<div data-inner>
+<div class="pair" data-block="grid" data-cols="2">
+<figure class="credit" data-block="cell">
+<div class="video" data-block="embed" data-src="https://www.youtube.com/watch?v=cCxWBvWclmQ" style="--ratio: 16/9"><iframe src="https://www.youtube-nocookie.com/embed/cCxWBvWclmQ" title="Anderson .Paak Mix" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 <figcaption><strong>Lighting Design</strong> // Anderson .Paak Mix<br>[Winter 2017]</figcaption>
 </figure>
-<figure class="credit">
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/pgo3H0xAHjw" title="Better Bright" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<figure class="credit" data-block="cell">
+<div class="video" data-block="embed" data-src="https://www.youtube.com/watch?v=pgo3H0xAHjw" style="--ratio: 16/9"><iframe src="https://www.youtube-nocookie.com/embed/pgo3H0xAHjw" title="Better Bright" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 <figcaption><strong>DF</strong> // Better Bright<br>[Winter 2020]</figcaption>
 </figure>
+</div>
+</div>
 </section>
-<section class="single">
-<figure class="credit">
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ApYfhz2I1tg" title="Pop MTL Teaser" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<section data-block="band">
+<div data-inner>
+<div class="single" data-block="grid" data-cols="1">
+<figure class="credit" data-block="cell">
+<div class="video" data-block="embed" data-src="https://www.youtube.com/watch?v=ApYfhz2I1tg" style="--ratio: 16/9"><iframe src="https://www.youtube-nocookie.com/embed/ApYfhz2I1tg" title="Pop MTL Teaser" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 <figcaption><strong>Technical Direction</strong> // Pop MTL Teaser<br>[Fall 2016]</figcaption>
 </figure>
+</div>
+</div>
 </section>
-<section class="pair">
-<figure class="credit">
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/dpEVRQtCFRw" title="Textsplorations Animation" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<section data-block="band">
+<div data-inner>
+<div class="pair" data-block="grid" data-cols="2">
+<figure class="credit" data-block="cell">
+<div class="video" data-block="embed" data-src="https://www.youtube.com/watch?v=dpEVRQtCFRw" style="--ratio: 16/9"><iframe src="https://www.youtube-nocookie.com/embed/dpEVRQtCFRw" title="Textsplorations Animation" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 <figcaption><strong>Animation, Sound, Camera, Edit</strong> // Textsplorations Animation<br>[Fall 2012]</figcaption>
 </figure>
-<figure class="credit">
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/0-jkvjlJvUs" title="Shop Sounds" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<figure class="credit" data-block="cell">
+<div class="video" data-block="embed" data-src="https://www.youtube.com/watch?v=0-jkvjlJvUs" style="--ratio: 16/9"><iframe src="https://www.youtube-nocookie.com/embed/0-jkvjlJvUs" title="Shop Sounds" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 <figcaption><strong>Camera, Sound, Edit</strong> // Shop Sounds<br>[Fall 2014]</figcaption>
 </figure>
+</div>
+</div>
 </section>
 
-<section class="series">
-<p><strong><u>Brigitte Naggar’s “The Shir Joy Project”</u> [2014]</strong></p>
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/8ZOufLGOQDI" title="Brigitte Naggar’s “The Shir Joy Project”" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<section class="series" data-block="band">
+<div data-inner>
+<div data-block="text"><p><strong><u>Brigitte Naggar’s “The Shir Joy Project”</u> [2014]</strong></p></div>
+<div class="video" data-block="embed" data-src="https://www.youtube.com/watch?v=8ZOufLGOQDI" style="--ratio: 16/9"><iframe src="https://www.youtube-nocookie.com/embed/8ZOufLGOQDI" title="Brigitte Naggar’s “The Shir Joy Project”" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+</div>
 </section>
 </main>
 </body>
