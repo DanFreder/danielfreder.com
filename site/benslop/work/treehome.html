@@ -6,35 +6,51 @@
 <title>Treehouse / Treehome — dan freder</title>
 <meta name="description" content="Treehome is a nightly site-specific installation conceived in 2013, when local legends rebuilt this structure. Since, the piece has become a staple @ Otis Mountain, and returned annually.…">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../../site.css">
+<link rel="stylesheet" href="../../theme.css">
+<script src="../../site.js" defer></script>
 </head>
-<body>
-<header class="site">
-  <a class="name" href=".././">dan freder</a>
-  <nav>
+<body data-theme="benslop">
+<header class="site" data-block="band" data-role="header" data-layout="split">
+  <div data-inner>
+  <div data-block="text"><p><a class="name" href=".././">dan freder</a></p></div>
+  <nav data-block="tabs">
     <a href=".././">work</a>
     <a href="../about.html">about</a>
   </nav>
+  </div>
 </header>
 <main>
-<article class="work">
-<h1>Treehouse / Treehome</h1>
-<p class="meta">2013–2024</p>
-<p class="sub">192 lightbulbs, 4 microphones, 1 tree</p>
-<div class="text">
+<article class="work" data-block="band">
+<div data-inner>
+<div data-block="text"><h1>Treehouse / Treehome</h1></div>
+<div data-block="text" data-tone="muted"><p class="meta">2013–2024</p></div>
+<div data-block="text"><p class="sub">192 lightbulbs, 4 microphones, 1 tree</p></div>
+<div class="text" data-block="text">
 <p>Treehome is a nightly site-specific installation conceived in 2013, when local legends rebuilt this structure. Since, the piece has become a staple @ Otis Mountain, and returned annually. The 2024 version was bigger and brighter to commemorate the festival’s 10th anniversary.</p>
 <p>Lights animate relative to ambient noise. Localized sounds accentuate 4 zones, while the average of each zone affects global parameters.<br>Treehome is a warm, inclusive installation designed to promote the interconnectedness of all things.</p>
 <p><u>Special Thanks:</u><br><a href="https://www.instagram.com/biglakerecordingco/">Dan Rome</a><br><a href="https://www.instagram.com/largewilliamstyles/">Will Anderson</a><br>Matt Silverstein<br><a href="https://www.otismountain.com/">Otis Mountain</a></p>
 </div>
-<div class="media">
-  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/9gkfZCGkrGg" title="Treehouse / Treehome" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+  <div class="video" data-block="embed" data-src="https://www.youtube.com/watch?v=9gkfZCGkrGg" style="--ratio: 16/9"><iframe src="https://www.youtube-nocookie.com/embed/9gkfZCGkrGg" title="Treehouse / Treehome" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 </div>
 </article>
-<nav class="pager"><span></span><a href="sound-house.html">sound house →</a></nav>
+<section data-block="band">
+<div data-inner>
+<div class="pager" data-block="grid" data-cols="2" data-stack="never">
+  <div data-block="cell">
+  </div>
+  <div data-block="cell" data-align="right">
+    <div data-block="text" data-tone="muted"><p><a href="sound-house.html">sound house →</a></p></div>
+  </div>
+</div>
+</div>
+</section>
 </main>
-<footer class="site">
-  <span>freder [dot] daniel [at] gmail [dotcom]</span>
-  <span>Montréal</span>
+<footer class="site" data-block="band" data-role="footer" data-layout="split">
+  <div data-inner>
+  <div data-block="text"><p><span>freder [dot] daniel [at] gmail [dotcom]</span></p></div>
+  <div data-block="text"><p><span>Montréal</span></p></div>
+  </div>
 </footer>
 </body>
 </html>

@@ -6,41 +6,58 @@
 <title>Cancer Has Structure — dan freder</title>
 <meta name="description" content="A collaboration with George Simeo for the Montreal Neurological Institute. Custom-built LED screens visualize normal and cancerous stem cell development in 3 stages. More info available here. Documentation…">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../../site.css">
+<link rel="stylesheet" href="../../theme.css">
+<script src="../../site.js" defer></script>
 </head>
-<body>
-<header class="site">
-  <a class="name" href=".././">dan freder</a>
-  <nav>
+<body data-theme="benslop">
+<header class="site" data-block="band" data-role="header" data-layout="split">
+  <div data-inner>
+  <div data-block="text"><p><a class="name" href=".././">dan freder</a></p></div>
+  <nav data-block="tabs">
     <a href=".././">work</a>
     <a href="../about.html">about</a>
   </nav>
+  </div>
 </header>
 <main>
-<article class="work">
-<h1>Cancer Has Structure</h1>
-<p class="meta">2018</p>
-<div class="text">
+<article class="work" data-block="band">
+<div data-inner>
+<div data-block="text"><h1>Cancer Has Structure</h1></div>
+<div data-block="text" data-tone="muted"><p class="meta">2018</p></div>
+<div class="text" data-block="text">
 <p>A collaboration with George Simeo for the Montreal Neurological Institute. Custom-built LED screens visualize normal and cancerous stem cell development in 3 stages.</p>
 <p><a href="https://www.gsimeo.com/neuro-rise-and-fall">More info available here.</a><br>Documentation by Jon Yu.</p>
 </div>
-<div class="media">
-  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/49XkFyhQjyY" title="Cancer Has Structure" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-  <div class="grid">
-    <a href="../../images/cancer-has-structure/neuro-top.jpg"><img src="../../images/cancer-has-structure/neuro-top.jpg" alt="Cancer Has Structure" loading="lazy"></a>
-    <a href="../../images/cancer-has-structure/neuro-installation-pillar-02-side.jpg"><img src="../../images/cancer-has-structure/neuro-installation-pillar-02-side.jpg" alt="Cancer Has Structure" loading="lazy"></a>
-    <a href="../../images/cancer-has-structure/neuro2.jpg"><img src="../../images/cancer-has-structure/neuro2.jpg" alt="Cancer Has Structure" loading="lazy"></a>
-    <a href="../../images/cancer-has-structure/neuro-installation-pillar-01.jpg"><img src="../../images/cancer-has-structure/neuro-installation-pillar-01.jpg" alt="Cancer Has Structure" loading="lazy"></a>
-    <a href="../../images/cancer-has-structure/neuro-installation-pillar-02.jpg"><img src="../../images/cancer-has-structure/neuro-installation-pillar-02.jpg" alt="Cancer Has Structure" loading="lazy"></a>
-    <a href="../../images/cancer-has-structure/neuro-installation-pillar-03.jpg"><img src="../../images/cancer-has-structure/neuro-installation-pillar-03.jpg" alt="Cancer Has Structure" loading="lazy"></a>
+  <div class="video" data-block="embed" data-src="https://www.youtube.com/watch?v=49XkFyhQjyY" style="--ratio: 16/9"><iframe src="https://www.youtube-nocookie.com/embed/49XkFyhQjyY" title="Cancer Has Structure" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+  <div class="grid" data-block="gallery" data-cols="3" style="--cell-ratio: 4/3">
+    <figure data-block="image"><a href="../../images/cancer-has-structure/neuro-top.jpg"><img src="../../images/cancer-has-structure/neuro-top.jpg" alt="Cancer Has Structure" loading="lazy"></a></figure>
+    <figure data-block="image"><a href="../../images/cancer-has-structure/neuro-installation-pillar-02-side.jpg"><img src="../../images/cancer-has-structure/neuro-installation-pillar-02-side.jpg" alt="Cancer Has Structure" loading="lazy"></a></figure>
+    <figure data-block="image"><a href="../../images/cancer-has-structure/neuro2.jpg"><img src="../../images/cancer-has-structure/neuro2.jpg" alt="Cancer Has Structure" loading="lazy"></a></figure>
+    <figure data-block="image"><a href="../../images/cancer-has-structure/neuro-installation-pillar-01.jpg"><img src="../../images/cancer-has-structure/neuro-installation-pillar-01.jpg" alt="Cancer Has Structure" loading="lazy"></a></figure>
+    <figure data-block="image"><a href="../../images/cancer-has-structure/neuro-installation-pillar-02.jpg"><img src="../../images/cancer-has-structure/neuro-installation-pillar-02.jpg" alt="Cancer Has Structure" loading="lazy"></a></figure>
+    <figure data-block="image"><a href="../../images/cancer-has-structure/neuro-installation-pillar-03.jpg"><img src="../../images/cancer-has-structure/neuro-installation-pillar-03.jpg" alt="Cancer Has Structure" loading="lazy"></a></figure>
   </div>
 </div>
 </article>
-<nav class="pager"><a href="df.html">← DF</a><a href="pyramid-scheme.html">Pyramid Scheme →</a></nav>
+<section data-block="band">
+<div data-inner>
+<div class="pager" data-block="grid" data-cols="2" data-stack="never">
+  <div data-block="cell">
+    <div data-block="text" data-tone="muted"><p><a href="df.html">← DF</a></p></div>
+  </div>
+  <div data-block="cell" data-align="right">
+    <div data-block="text" data-tone="muted"><p><a href="pyramid-scheme.html">Pyramid Scheme →</a></p></div>
+  </div>
+</div>
+</div>
+</section>
 </main>
-<footer class="site">
-  <span>freder [dot] daniel [at] gmail [dotcom]</span>
-  <span>Montréal</span>
+<footer class="site" data-block="band" data-role="footer" data-layout="split">
+  <div data-inner>
+  <div data-block="text"><p><span>freder [dot] daniel [at] gmail [dotcom]</span></p></div>
+  <div data-block="text"><p><span>Montréal</span></p></div>
+  </div>
 </footer>
 </body>
 </html>

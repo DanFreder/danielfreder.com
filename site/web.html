@@ -9,28 +9,34 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oxygen:wght@400;700&amp;family=Raleway:ital,wght@0,400;0,700;1,400&amp;display=swap">
-<link rel="stylesheet" href="classic.css">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="theme.css">
+<script src="site.js" defer></script>
 </head>
-<body>
-<header>
-  <a class="sitename" href="./">dan freder</a>
+<body data-theme="classic">
+<header data-block="band" data-role="header" data-align="center">
+  <div data-inner>
+    <div data-block="text"><p><a class="sitename" href="./">dan freder</a></p></div>
+    <nav data-block="tabs">
+      <a href="./">installation</a>
+      <a href="photo--video.html">photo &amp; video</a>
+      <a href="web.html" aria-current="page">web</a>
+      <a href="other.html">other</a>
+      <a href="bio--contact.html">bio / contact</a>
+    </nav>
+  </div>
 </header>
-<nav>
-  <ul>
-    <li><a href="./">installation</a></li>
-    <li><a href="photo--video.html">photo &amp; video</a></li>
-    <li class="active"><a href="web.html">web</a></li>
-    <li><a href="other.html">other</a></li>
-    <li><a href="bio--contact.html">bio / contact</a></li>
-  </ul>
-</nav>
 <main>
-<section class="row half">
-<div class="col">
-<figure class="link"><a href="https://dfduo.com/togetherWe.html"><img src="images/web/togetherwe.jpg" alt="DF - Together, We" loading="lazy"></a><figcaption>DF - Together, We</figcaption></figure>
+<section data-block="band">
+<div data-inner>
+<div class="row half" data-block="grid" data-cols="2">
+<div class="col" data-block="cell">
+<figure class="link" data-block="image"><a href="https://dfduo.com/togetherWe.html"><img src="images/web/togetherwe.jpg" alt="DF - Together, We" loading="lazy"></a><figcaption>DF - Together, We</figcaption></figure>
 </div>
-<div class="col">
-<figure class="link"><a href="https://dfduo.com/slowBurn.html"><img src="images/web/slowburn-2.jpg" alt="DF - Slow Burn" loading="lazy"></a><figcaption>DF - Slow Burn</figcaption></figure>
+<div class="col" data-block="cell">
+<figure class="link" data-block="image"><a href="https://dfduo.com/slowBurn.html"><img src="images/web/slowburn-2.jpg" alt="DF - Slow Burn" loading="lazy"></a><figcaption>DF - Slow Burn</figcaption></figure>
+</div>
+</div>
 </div>
 </section>
 </main>

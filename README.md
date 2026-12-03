@@ -1,6 +1,6 @@
 # danielfreder.com
 
-Dan Freder's portfolio. Plain HTML and CSS: no framework, no build step, nothing to install to edit it.
+Dan Freder's portfolio. Plain HTML and CSS: no framework, no build step. Edit it visually with [pinedan](https://github.com/pal3vsky/pinedan), or by hand.
 
 Every push to `main` is checked automatically (broken links, missing images, missing alt text). If the check passes, the site goes live on GitHub Pages about a minute later. If it fails, nothing changes on the live site and GitHub emails you what broke.
 
@@ -11,14 +11,15 @@ site/                  everything in here is the website
   index.html           home page (installation), in the old Weebly style
   web.html, photo--video.html, other.html, bio--contact.html
                        the other home-page tabs
-  classic.css          the look of those pages
   images/<piece>/      photos for each piece, shared by both versions
   favicon.svg          the little "df" icon in the browser tab
   benslop/             the minimal redesign, at danielfreder.com/benslop
     index.html         list of works
     about.html         bio and contact
     work/*.html        one page per piece
-    style.css          the look of the redesign
+  site.css             the building blocks every page is made of (from pinedan; don't edit)
+  site.js              the photo viewer: click a photo, ←/→ through the set, Esc to close
+  theme.css            your colours, fonts and spacing, one set per look ("classic" and "benslop")
 scripts/check.ts       the link checker CI runs
 .github/workflows/     the check-then-deploy pipeline
 ```
@@ -27,20 +28,26 @@ The old Weebly addresses (`/photo--video.html`, `/bio--contact.html`, …) are t
 
 ## Editing
 
-**Small text fixes:** open the file on github.com, click the pencil icon, edit, then "Commit changes". That's it, it deploys itself.
+**With the editor (recommended):**
 
-**Adding a new piece to the redesign** (`site/benslop/`):
+```sh
+bun install       # first time, and after pinedan updates
+bun run edit      # opens the editor in your browser
+```
 
-1. Put its photos in a new folder, e.g. `site/images/new-thing/`. Keep each photo under ~2 MB (2000 px on the long side is plenty).
-2. Copy an existing page in `site/benslop/work/` that looks similar (e.g. `pax.html` for photos, `beamscriber.html` for a video) and save it as `site/benslop/work/new-thing.html`.
-3. Change the title, year, text, photos and YouTube ID in the copy.
-   - A YouTube ID is the part after `v=` in a YouTube link: `youtube.com/watch?v=`**`z1W_Oqdq9jc`**
-   - `<div class="grid">` lays photos out as a grid; `<div class="stack">` stacks them full width.
-4. Add one line for it to the list in `site/benslop/index.html`:
-   ```html
-   <li><a href="work/new-thing.html"><span class="title">new thing</span><span class="year">2026</span></a></li>
-   ```
-5. Commit and push.
+- Click any text and type. Cmd+B / Cmd+I / Cmd+U for bold, italic, underline. Click away to save.
+- Click a photo or video to change it; drag photos from Finder onto the page to add them (they're resized for you); paste a YouTube, Vimeo, SoundCloud or Bandcamp link to embed it.
+- "+" between blocks adds text, photos, galleries, videos or grids. Right-click anything for move, duplicate, align and delete.
+- The tabs button manages the home-page tabs; "New page…" in Cmd+K makes a page that isn't a tab (like a new `benslop/work/` piece).
+- The palette button changes colours and fonts.
+- Cmd+Z undoes. Cmd+/ lists every shortcut. The bottom bar says what anything does when you hover it.
+- When you're happy, press the cloud button to publish. It checks the site, saves your changes to GitHub, and the site updates about a minute later. If GitHub has newer changes it offers "Get latest" first.
+
+The editor only changes the parts of the files you touched, so the history on GitHub stays readable.
+
+**Small text fixes without the editor:** open the file on github.com, click the pencil icon, edit, then "Commit changes". That's it, it deploys itself.
+
+**By hand:** pages are made of blocks: plain HTML elements marked with `data-block` (see [pinedan's block reference](https://github.com/pal3vsky/pinedan/blob/v0.1.0/docs/blocks.md)). The easiest way to add a piece by hand is to copy a similar page in `site/benslop/work/`, change its text and photos, and add a line for it to `site/benslop/index.html`. A YouTube ID is the part after `v=` in a YouTube link: `youtube.com/watch?v=`**`z1W_Oqdq9jc`**.
 
 Links between pages must be relative (`work/pax.html`, `../../images/...`), never starting with `/`. The checker will tell you if one slips through.
 
@@ -49,7 +56,8 @@ Links between pages must be relative (`work/pax.html`, `../../images/...`), neve
 Needs [Bun](https://bun.sh) (`curl -fsSL https://bun.sh/install | bash`).
 
 ```sh
-bun run dev      # preview at http://localhost:8000
+bun run edit     # the editor, at http://localhost:8100/__pinedan/
+bun run dev      # plain preview at http://localhost:8000
 bun run check    # run the same link check CI runs
 bun test         # test the checker itself
 ```
