@@ -9,6 +9,6 @@
     "edit": "pinedan site"
   },
   "devDependencies": {
-    "pinedan": "github:pal3vsky/pinedan#ben/prototypes/content-panel"
+    "pinedan": "github:pal3vsky/pinedan#v0.1.0"
   }
 }
